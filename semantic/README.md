@@ -1,12 +1,12 @@
 Dit is één grote oefening die gericht is op het begrijpen en toepassen van de juiste semantiek binnen HTML5. Zorg ervoor dat je de semantische elementen op de juiste manier gebruikt om de structuur en betekenis van je webpagina correct te definiëren.
 
 ### 1. basisstructuur van de HTML-pagina
-* Maak een nieuwe HTML5-pagina “index.html” met de juiste doctype-declaratie en een `<head>`-sectie.
+* Maak een nieuwe HTML5-pagina "index.html" met de juiste doctype-declaratie en een `<head>`-sectie.
 * Voeg een paginatitel toe in de `<title>`-tag in het `<head>`-gedeelte.
 * Maak een <body>-element aan voor de inhoud van de pagina
 
 ### 2. header & navigatie (nav)
-* Binnen de <body>-sectie, voeg je een <header>-element toe met een titel die de naam van je webpagina vertegenwoordigt.
+* Binnen de `<body>`-sectie, voeg je een `<header>`-element toe met een titel die de naam van je webpagina vertegenwoordigt.
 * Voeg een navigatiemenu toe met ten minste drie links naar verschillende secties op je pagina. Gebruik hiervoor `<nav>` en `<ul>` met `<li>`-elementen.
 
 ### 3. hoofdinhoud (main)
@@ -22,14 +22,14 @@ Voeg een zijbalk toe en gebruik hiervoor een `<aside>`-element. Zet in de zijbal
 ### 5. footer
 Voeg een `<footer>`-element toe onderaan je pagina. Plaats hierin volgende informatie:
 * een voettekst met een copyright-teken jaar AP-Hogeschool
-* op de tekst “AP-Hogeschool” plaats je een link naar de website van de school die zal openen in een nieuw venster
+* op de tekst "AP-Hogeschool" plaats je een link naar de website van de school die zal openen in een nieuw venster
 
-### 6. afbeeldingen en multimedia
-Voeg afbeeldingen en multimedia toe aan:
-* in de header een logo
-* in de hoofdinhoud van je pagina gebruik je `<figure>` en `<figcaption>` voor afbeeldingen en `<audio>` of `<video>` voor multimedia-inhoud
+### 6. afbeeldingen
+Voeg afbeeldingen toe:
+* in de header het logo
+* in de hoofdinhoud van je pagina gebruik je `<figure>` en `<figcaption>` voor de afbeelding
 
-> maak gebruik van rechtenvrije afbeeldingen
+> maak gebruik van afbeeldingen uit de images folder
 
 ### 7. aanvullende semantische elementen
 Gebruik minstens 2 andere relevante semantische elementen zoals speciale karakters, `<abbr>` voor afkortingen, `<blockquote>`, `<q>` enzovoort, om de betekenis van je inhoud te verduidelijken.
