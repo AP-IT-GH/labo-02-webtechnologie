@@ -19,6 +19,6 @@
 9. [person-profile](person-profile/)
 10. [webpage-ap-base](webpage-ap-base/)
 11. [webpage-ap-link](webpage-ap-link/)
-11. [webpage-ap-image](webpage-ap-image/)
+12. [gazet](gazet/)
 13. [recipe-advanced](recipe-advanced/)
 14. [semantic](semantic/)
