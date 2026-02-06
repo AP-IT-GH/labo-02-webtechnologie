@@ -8,7 +8,7 @@
 
 ## Oefeningen
 
-1. [link](link/)
+1. [link-relative](link-relative/)
 2. [link-new-page](link-new-page/)
 3. [link-internal](link-internal/)
 4. [lists-bullet](lists-bullet/)
